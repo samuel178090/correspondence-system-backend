@@ -8,8 +8,7 @@ module.exports = {
     "host": process.env.DB_HOST || "127.0.0.1",
     "port": process.env.DB_PORT || 3306,
     "dialect": "mysql",
-    "dialectOptions": {
-    },
+    "dialectOptions": {},
     "timezone": "+02:00"
   },
   "test": {
@@ -26,8 +25,7 @@ module.exports = {
     "host": process.env.DB_HOST || "127.0.0.1",
     "port": process.env.DB_PORT || 3306,
     "dialect": "mysql",
-    "dialectOptions": {
-    },
+    "dialectOptions": {},
     "timezone": "+02:00"
   }
 }
